@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Mada Digital — مواقع العرض" width="100%">
+  <img src="banner.png" alt="Mada Digital — Demo Websites" width="100%">
 </p>
 
 <div dir="rtl" align="right">

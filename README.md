@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="banner.png" alt="Mada Digital — Demo Websites" width="100%">
-</p>
-
 <div dir="rtl" align="right">
 
 ## مواقع العرض
